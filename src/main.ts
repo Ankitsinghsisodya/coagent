@@ -28,7 +28,7 @@ export async function main(argv: string[]): Promise<void> {
 
 	const settings = await loadSettings();
 
-	const providerName = args.provider ?? settings.provider ?? process.env.COGENT_PROVIDER ?? "gemini";
+	const providerName = args.provider ?? settings.provider ?? process.env.COGENT_PROVIDER ?? "groq";
 	const model = args.model ?? settings.model ?? process.env.COGENT_MODEL ?? getDefaultModel(providerName);
 
 	const messages: Message[] = [];

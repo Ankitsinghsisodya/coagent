@@ -78,8 +78,8 @@ if (geminiKey) {
 }
 
 if (groqKey) {
-	await testProvider("groq", "llama-3.3-70b-versatile", groqKey);
-	await testToolCall("groq", "llama-3.3-70b-versatile", groqKey);
+	await testProvider("groq", "openai/gpt-oss-120b", groqKey);
+	await testToolCall("groq", "openai/gpt-oss-120b", groqKey);
 }
 
 console.log("\n✓ All provider tests passed!\n");

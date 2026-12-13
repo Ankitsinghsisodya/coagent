@@ -10,7 +10,7 @@ const geminiKey = process.env.GEMINI_API_KEY;
 const groqKey = process.env.GROQ_API_KEY;
 
 const providerName = geminiKey ? "gemini" : groqKey ? "groq" : null;
-const model = geminiKey ? "gemini-2.5-flash" : "llama-3.3-70b-versatile";
+const model = geminiKey ? "gemini-2.5-flash" : "openai/gpt-oss-120b";
 
 if (!providerName) {
 	console.error("No API keys found. Set GEMINI_API_KEY or GROQ_API_KEY.");

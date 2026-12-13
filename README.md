@@ -233,7 +233,7 @@ Options
 ```
 
 ```bash
-cogent --provider groq --model llama-3.3-70b-versatile "refactor src/tools/grep.ts"
+cogent --provider groq --model openai/gpt-oss-120b "refactor src/tools/grep.ts"
 cogent --list-models
 ```
 
@@ -249,7 +249,7 @@ Settings merge from three sources, each overriding the previous:
 // .cogent/settings.json
 {
   "provider": "groq",
-  "model": "llama-3.3-70b-versatile",
+  "model": "openai/gpt-oss-120b",
   "systemPromptExtra": "Prefer functional style. Keep diffs small."
 }
 ```
@@ -281,11 +281,9 @@ JSON-Schema `inputSchema`, and an async `execute`. Register it in
 | Gemini | `gemini-2.5-pro` | 1M |
 | Gemini | `gemini-2.5-flash` | 1M |
 | Gemini | `gemini-2.0-flash` | 1M |
-| Groq | `llama-3.3-70b-versatile` | 128K |
-| Groq | `llama-3.1-8b-instant` | 128K |
-| Groq | `deepseek-r1-distill-llama-70b` | 128K |
-| Groq | `qwen-qwq-32b` | 128K |
-| Groq | `moonshotai/kimi-k2-instruct` | 131K |
+| Groq | `openai/gpt-oss-120b` | 131K |
+| Groq | `openai/gpt-oss-20b` | 131K |
+| Groq | `qwen/qwen3.8-27b` | 131K |
 
 Adding a model is one entry in `src/providers/index.ts`.
 
